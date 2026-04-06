@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0f172a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* App container */
+.app {
+    background: #1e293b;
+    padding: 25px;
+    width: 320px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    margin-bottom: 15px;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: #334155;
+    color: white;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    flex: 1;
+    margin: 5px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.add {
+    background: #38bdf8;
+    color: black;
+}
+
+.calc {
+    background: #22c55e;
+    color: black;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* Result Card */
+.card {
+    margin-top: 15px;
+    padding: 15px;
+    background: #334155;
+    border-radius: 12px;
+    line-height: 1.6;
+}
